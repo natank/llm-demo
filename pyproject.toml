@@ -1,0 +1,13 @@
+[project]
+name = "llm-demo"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
